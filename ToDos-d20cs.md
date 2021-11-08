@@ -8,7 +8,7 @@
 
 ## Technical
 * update dependencies
-  * update koinVersion = '3.1.3'
+  * [DONE] update koinVersion = '3.1.3'
 * remove one deprecation warning per release
 * extend CharacterCreateActivity from ComposeActivity
 * rename CharacterCreateActivity to CharacterCreatorActivity
