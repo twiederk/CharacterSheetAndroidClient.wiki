@@ -1,6 +1,5 @@
 # Definition of Done
 
-## d20 character sheet app
 * inspect code (scope: No SQL)
   * Android: 59 warnings
   * Java 28 warnings
