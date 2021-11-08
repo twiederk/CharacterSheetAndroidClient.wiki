@@ -1,5 +1,3 @@
-# Definition of Done
-
 * inspect code (scope: No SQL)
   * Android: 59 warnings
   * Java 28 warnings
