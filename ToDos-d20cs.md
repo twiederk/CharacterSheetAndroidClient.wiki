@@ -1,8 +1,7 @@
 # Requirements
 ## Business
 * add class selection screen with images to character creator
-* make GitHub repo CharacterSheetAndroidClient public
-  * move wiki content from d20Framework repo to d20cs repo
+* [DONE] make GitHub repo CharacterSheetAndroidClient public
 
 
 
