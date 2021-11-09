@@ -9,10 +9,11 @@
 ## Technical
 * [DONE] update dependencies
 * [DONE] rename CharacterCreateActivity to CharacterCreatorActivity and ComposeActivity
-* remove one deprecation warning per release
 * use `by` instead of `=` in `RaceScreenViewModel`, `ClassScreenViewModel `and `EquipmentScreenViewModel`
 * CharacterCreator should use domain objects not view models
 * move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
+* remove one deprecation warning per release
+  * AndroidManifest.xml android:allowBackup="true" (https://developer.android.com/guide/topics/data/autobackup)
 
 
 # ToDos
