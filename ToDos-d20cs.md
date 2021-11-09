@@ -18,7 +18,6 @@
 
 
 # ToDos
-* DoR
 * update dependencies
 * choose deprecation warning to fix
 
@@ -32,5 +31,5 @@
 
 
 # Ideas
-
+* move wiki page Character Creator from d20framework wiki to d20cs wiki
 
