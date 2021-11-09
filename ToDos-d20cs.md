@@ -7,18 +7,15 @@
 
 
 ## Technical
-* update dependencies
-  * [DONE] update koinVersion = '3.1.3'
+* [DONE] update dependencies
+* [DONE] rename CharacterCreateActivity to CharacterCreatorActivity and ComposeActivity
 * remove one deprecation warning per release
-* extend CharacterCreateActivity from ComposeActivity
-* rename CharacterCreateActivity to CharacterCreatorActivity
 * use `by` instead of `=` in `RaceScreenViewModel`, `ClassScreenViewModel `and `EquipmentScreenViewModel`
 * CharacterCreator should use domain objects not view models
 * move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 
 
 # ToDos
-* update dependencies
 * choose deprecation warning to fix
 
 
