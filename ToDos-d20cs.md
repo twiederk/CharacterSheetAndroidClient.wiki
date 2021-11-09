@@ -9,7 +9,11 @@
 ## Technical
 * [DONE] update dependencies
 * [DONE] rename CharacterCreateActivity to CharacterCreatorActivity and ComposeActivity
-* use `by` instead of `=` in `RaceScreenViewModel`, `ClassScreenViewModel `and `EquipmentScreenViewModel`
+* use `by` instead of `=` in
+  * [DONE] `RaceScreenViewModel`
+  * `ClassScreenViewModel`
+  * `AbilityScoresViewModel`
+  * `EquipmentScreenViewModel`
 * CharacterCreator should use domain objects not view models
 * move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 * remove one deprecation warning per release
