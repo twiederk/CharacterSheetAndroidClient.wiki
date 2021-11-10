@@ -16,6 +16,10 @@
 
 
 # ToDos
+* update progress bar in each screen (steps 1 to 5)
+* remove everything except class from ClassScreen and ClassScreenViewModel
+* implement list with images of classes including ClassCard
+* create AppearanceScreenViewModel
 * [Test backup and restore](https://developer.android.com/guide/topics/data/testingbackup)
 
 
