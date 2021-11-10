@@ -16,8 +16,7 @@
 
 
 # ToDos
-* create AppearanceScreenViewModel
-* remove everything except class from ClassScreen and ClassScreenViewModel
+* fix KoinConfigurationInstrumentedTest
 * implement list with images of classes including ClassCard
 * [Test backup and restore](https://developer.android.com/guide/topics/data/testingbackup)
 
