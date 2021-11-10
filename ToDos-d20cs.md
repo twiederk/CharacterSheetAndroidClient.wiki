@@ -10,7 +10,6 @@
 * [DONE] update dependencies
 * [DONE] rename CharacterCreateActivity to CharacterCreatorActivity and ComposeActivity
 * [DONE] use delegate for properties of view models
-* CharacterCreator should use domain objects not view models
 * move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 * remove deprecation warning 
   * AndroidManifest.xml android:allowBackup="true" (https://developer.android.com/guide/topics/data/autobackup)
@@ -31,4 +30,5 @@
 
 # Ideas
 * move wiki page Character Creator from d20framework wiki to d20cs wiki
+* CharacterCreator should use domain objects not view models
 
