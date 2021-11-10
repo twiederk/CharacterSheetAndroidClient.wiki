@@ -12,18 +12,19 @@
 * [DONE] use delegate for properties of view models
 * CharacterCreator should use domain objects not view models
 * move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
-* remove one deprecation warning per release
+* remove deprecation warning 
   * AndroidManifest.xml android:allowBackup="true" (https://developer.android.com/guide/topics/data/autobackup)
 
 
 # ToDos
-* choose deprecation warning to fix
+* [Test backup and restore](https://developer.android.com/guide/topics/data/testingbackup)
 
 
 
 # Know-How
 * [Compose and other libraries](https://developer.android.com/jetpack/compose/libraries)
-* [Back up user data with Auto Backup  |  Android Developers](https://developer.android.com/guide/topics/data/autobackup?hl=sl)
+* [Back up user data with Auto Backup  |  Android Developers](https://developer.android.com/guide/topics/data/autobackup)
+* [Test backup and restore](https://developer.android.com/guide/topics/data/testingbackup)
 * [Android Espresso Tutorial - Testing Fragment in Isolation](https://youtu.be/4kYiSd2QsRE)
 * [Easy Instrumented Tests (UI Tests) for Android in 2021](https://proandroiddev.com/easy-instrumented-tests-ui-tests-for-android-in-2021-2e28134ff309)
 
