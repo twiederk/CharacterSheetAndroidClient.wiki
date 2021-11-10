@@ -16,8 +16,19 @@
 
 
 # ToDos
-* fix KoinConfigurationInstrumentedTest
+* check mock data ofKoinConfigurationInstrumentedTest
+* review mockup of ClassScreen
+  * check own mockup in pdf
+  * check mockup of french character creator
 * implement list with images of classes including ClassCard
+* add imageId to class table
+* DoR for d20framework
+* add imageId to ClassDao and SqlClassDao
+* add imageId to createDatabase.sql
+* select class images from assets
+* add class images to excel files of all game systems
+* add class images to sql files of all game systems
+* add imageId and class images to sql update scripts of all game systems
 * [Test backup and restore](https://developer.android.com/guide/topics/data/testingbackup)
 
 
