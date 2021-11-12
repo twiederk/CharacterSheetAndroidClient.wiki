@@ -16,7 +16,6 @@
 
 
 # ToDos
-* implement list with images of classes including ClassCard
 * add imageId to class table
 * DoR for d20framework
 * add imageId to CharacterClass
