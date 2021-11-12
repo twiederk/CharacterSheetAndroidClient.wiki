@@ -27,6 +27,7 @@
 * add class images to excel files of all game systems
 * add class images to sql files of all game systems
 * add imageId and class images to sql update scripts of all game systems
+* fix: getBitmap is implemented twice (Race- and ClassScreenViewModel)
 * [Test backup and restore](https://developer.android.com/guide/topics/data/testingbackup)
 
 
