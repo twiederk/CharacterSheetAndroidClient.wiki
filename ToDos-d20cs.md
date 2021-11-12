@@ -16,10 +16,7 @@
 
 
 # ToDos
-* check mock data ofKoinConfigurationInstrumentedTest
-* review mockup of ClassScreen
-  * check own mockup in pdf
-  * check mockup of french character creator
+* create mockup of ClassScreen
 * implement list with images of classes including ClassCard
 * add imageId to class table
 * DoR for d20framework
