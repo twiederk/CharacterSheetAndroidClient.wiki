@@ -19,6 +19,8 @@
 * implement list with images of classes including ClassCard
 * add imageId to class table
 * DoR for d20framework
+* add imageId to CharacterClass
+  * fix ClassCard: val imageBitmap = remember { getBitmap(0).asImageBitmap() }
 * add imageId to ClassDao and SqlClassDao
 * add imageId to createDatabase.sql
 * by class images from assets store
