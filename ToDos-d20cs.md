@@ -18,7 +18,8 @@
 # ToDos
 * add class images to excel files of all game systems
   * DnD5e
-    * check class images of DnD5e in app
+    * **check class images of DnD5e in app**
+    * **check background of class images**
   * DnDv35
   * Pathfinder
 * add class images to sql files of all game systems
