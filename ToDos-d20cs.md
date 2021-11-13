@@ -22,7 +22,12 @@
   * fix ClassCard: val imageBitmap = remember { getBitmap(0).asImageBitmap() }
 * add imageId to ClassDao and SqlClassDao
 * add imageId to createDatabase.sql
-* copy createDatabase.sql to CharacterSheetAndroidClient project
+* copy sql scripts from framework to CharacterSheetAndroidClient
+  * create_database.sql
+  * dnd5e_phb_data.sql
+  * dndv35_phb_data.sql
+  * pathfinder_crb_data.sql
+  * pathfinder_apg_data.sql
 * check reuse of race images for classes
 * buy class images from assets store
 * add class images to excel files of all game systems
