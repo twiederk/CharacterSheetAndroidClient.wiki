@@ -16,8 +16,15 @@
 
 
 # ToDos
-* check reuse of race images for classes
-* buy class images from assets store
+* add class images to excel files of all game systems
+  * DnD5e
+    * check class images of DnD5e in app
+  * DnDv35
+  * Pathfinder
+* add class images to sql files of all game systems
+  * DnD5e
+  * DnDv35
+  * Pathfinder
 * fix ignored tests in framework
 * copy sql scripts from framework to CharacterSheetAndroidClient
   * create_database.sql
@@ -25,8 +32,6 @@
   * dndv35_phb_data.sql
   * pathfinder_crb_data.sql
   * pathfinder_apg_data.sql
-* add class images to excel files of all game systems
-* add class images to sql files of all game systems
 * add imageId and class images to sql update scripts of all game systems
 * Update ClassScreenComposeTest
 * fix: getBitmap is implemented twice (Race- and ClassScreenViewModel)
