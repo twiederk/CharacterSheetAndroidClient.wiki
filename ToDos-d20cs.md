@@ -22,6 +22,7 @@
   * fix ClassCard: val imageBitmap = remember { getBitmap(0).asImageBitmap() }
 * add imageId to ClassDao and SqlClassDao
 * add imageId to createDatabase.sql
+* copy createDatabase.sql to CharacterSheetAndroidClient project
 * check reuse of race images for classes
 * buy class images from assets store
 * add class images to excel files of all game systems
