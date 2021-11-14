@@ -26,6 +26,7 @@
   * DnD5e
   * DnDv35
   * Pathfinder
+* display different class information depending on game system (composables and inheritance)
 * fix ignored tests in framework
 * copy sql scripts from framework to CharacterSheetAndroidClient
   * create_database.sql
