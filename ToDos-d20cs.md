@@ -16,8 +16,9 @@
 
 
 # ToDos
-* add imageId and class images to sql update scripts of all game systems
 * fix ignored tests in framework
+* DoD d20framework
+* Release d20framework
 * display different class information depending on game system (composables and inheritance)
 * Update ClassScreenComposeTest
 * fix: getBitmap is implemented twice (Race- and ClassScreenViewModel)
