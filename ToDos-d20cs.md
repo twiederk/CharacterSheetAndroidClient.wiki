@@ -16,7 +16,6 @@
 
 
 # ToDos
-* fix ignored tests in framework
 * DoD d20framework
 * Release d20framework
 * display different class information depending on game system (composables and inheritance)
