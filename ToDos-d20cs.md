@@ -16,8 +16,6 @@
 
 
 # ToDos
-* DoD d20framework
-* Release d20framework
 * display different class information depending on game system (composables and inheritance)
 * Update ClassScreenComposeTest
 * fix: getBitmap is implemented twice (Race- and ClassScreenViewModel)
