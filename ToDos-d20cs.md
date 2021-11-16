@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* add class selection screen with images to character creator
+* [DONE] add class selection screen with images to character creator
 * [DONE] make GitHub repo CharacterSheetAndroidClient public
 
 
@@ -16,8 +16,8 @@
 
 
 # ToDos
-* display different class information depending on game system (composables and inheritance)
-* Update ClassScreenComposeTest
+* move hardcoded text in ClassScreen to strings.xml
+* check modifiers of ClassScreen composables
 * fix: getBitmap is implemented twice (Race- and ClassScreenViewModel)
 * [Test backup and restore](https://developer.android.com/guide/topics/data/testingbackup)
 
