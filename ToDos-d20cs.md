@@ -16,7 +16,6 @@
 
 
 # ToDos
-* move hardcoded text in ClassScreen to strings.xml
 * check modifiers of ClassScreen composables
 * fix: getBitmap is implemented twice (Race- and ClassScreenViewModel)
 * [Test backup and restore](https://developer.android.com/guide/topics/data/testingbackup)
