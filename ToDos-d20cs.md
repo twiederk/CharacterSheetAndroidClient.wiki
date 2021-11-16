@@ -15,7 +15,6 @@
 
 
 # ToDos
-* fix: getBitmap is implemented twice (Race- and ClassScreenViewModel)
 * DoD
 * Release
 
