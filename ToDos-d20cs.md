@@ -11,13 +11,11 @@
 * [DONE] rename CharacterCreateActivity to CharacterCreatorActivity and ComposeActivity
 * [DONE] use delegate for properties of view models
 * [DONE] AndroidManifest.xml android:allowBackup="true"
-* move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 
 
 
 # ToDos
 * fix: getBitmap is implemented twice (Race- and ClassScreenViewModel)
-* move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 * DoD
 * Release
 
