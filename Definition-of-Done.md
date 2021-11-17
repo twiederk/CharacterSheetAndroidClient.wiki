@@ -1,16 +1,15 @@
 * inspect code (scope: No SQL)
-  * Android: 59 warnings
+  * Android: 87 warnings
   * Java 28 warnings
-  * Kotlin 6 warning
-  * Proofreading 71 typos
+  * Proofreading 68 typos
   * XML 6 warnings
 * number of @SuppressWarnings: 11
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-  * unit tests: 186/ 186
+  * unit tests: 196 / 196
   * coverage: Class: 24% | Method: 9% | Line: 8% (com.android.ash.charactersheet)
-  * instrumented tests: 258 passed, 1 skipped / 259
+  * instrumented tests: 263 / 263
 * squashed to one commit
 * merged into master branch!!!
   * AFTER MERGE: deleted feature branch
