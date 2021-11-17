@@ -17,12 +17,12 @@
 
 = App Stores
 == Google Play Store
+* update last changes (`C:\Daten\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)
 * `https://play.google.com/apps/publish/`
 * _//update screenshots (480x800, `C:\Daten\projects\DnDFramework\Marketing\AndroidMarket\Screenshots`)_
 * _//update description (`C:\Daten\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)_
 * _//update marketing text (`C:\Daten\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)_
 * _//update prices_
-* update last changes (`C:\Daten\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)
 * upload signed app bundle (aab) and publish
 * CHECK VERSION IN DEVELOPER CONSOLE
 
