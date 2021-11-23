@@ -1,13 +1,35 @@
 # Requirements
 ## Business
+* add saves to DnD5e
+  * place next to combat view
+  * requires class information about saving throws => database change
+  * saves differ from DnDv35 and Pathfinder
+  * add button so throw saving throw
+* open new installation with DnD5e (change PreferenceServiceImpl.java:46)
 
 
 
 ## Technical
+* remove one deprecation warning per release
+* configure Android Studio errors and warnings to 0
+* Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
+* remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
+* use LazyColumn for RaceList, Class and StarterBoxList
+```
+    LazyColumn(modifier = modifier) {
+        items(items = raceList) { race ->
+            RaceCard(assetId = R.drawable.race_dwarf, race = race)
+            Divider(color = Color.Black)
+        }
+    }
+```
 
 
 
 # ToDos
+* DoR
+* update dependencies
+* choose deprecation warning to fix
 
 
 
