@@ -12,6 +12,7 @@
 ## Technical
 * [DONE] update dependencies
 * remove one deprecation warning per release
+  ** remove deprecated 'kotlin-android-extensions'
 * configure Android Studio errors and warnings to 0
 * Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
 * remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
@@ -35,6 +36,7 @@
 # Know-How
 * [A Compose state of mind: Using Jetpack Compose's automatic state observation](https://www.youtube.com/watch?v=rmv2ug-wW4U)
 * [Pair Programming – The Most Extreme XP Practice](https://www.davefarley.net/?p=214)
+* [Migrate from Kotlin synthetics to Jetpack view binding](https://developer.android.com/topic/libraries/view-binding/migration#groovy)
 
 
 
