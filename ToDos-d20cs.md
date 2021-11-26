@@ -11,8 +11,7 @@
 
 ## Technical
 * [DONE] update dependencies
-* remove one deprecation warning per release
-  ** remove deprecated 'kotlin-android-extensions'
+* [DONE] remove deprecated plugin 'kotlin-android-extensions'
 * configure Android Studio errors and warnings to 0
 * Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
 * remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
