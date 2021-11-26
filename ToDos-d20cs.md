@@ -28,7 +28,7 @@
 
 
 # ToDos
-* choose deprecation warning to fix
+* configure Android Studio errors and warnings to 0
 
 
 
