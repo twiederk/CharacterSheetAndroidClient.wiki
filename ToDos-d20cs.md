@@ -10,6 +10,7 @@
 
 
 ## Technical
+* [DONE] update dependencies
 * remove one deprecation warning per release
 * configure Android Studio errors and warnings to 0
 * Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
@@ -27,7 +28,6 @@
 
 
 # ToDos
-* update dependencies
 * choose deprecation warning to fix
 
 
