@@ -31,6 +31,7 @@
 * Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
 ** d20csframework
 *** `ItemServiceImpl.filterWeaponsByType` and `ItemServiceImpl.filterWeaponsByCombat` should not return weapons with weight of 0
+*** new version of d20csframework
 
 
 # Know-How
