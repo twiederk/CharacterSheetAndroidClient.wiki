@@ -36,6 +36,7 @@
 
 # Know-How
 * [A Compose state of mind: Using Jetpack Compose's automatic state observation](https://www.youtube.com/watch?v=rmv2ug-wW4U)
+* [Jetpack Compose basics code-along](https://www.youtube.com/watch?v=k3jvNqj4m08)
 * [Pair Programming – The Most Extreme XP Practice](https://www.davefarley.net/?p=214)
 * [Migrate from Kotlin synthetics to Jetpack view binding](https://developer.android.com/topic/libraries/view-binding/migration#groovy)
 
