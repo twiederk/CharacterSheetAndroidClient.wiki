@@ -27,6 +27,17 @@
 
 
 # ToDos
+* use LazyColumn for RaceList, Class and StarterBoxList
+** is it possible to load the bitmaps outside the lazy column (before the loop?)
+```
+    LazyColumn(modifier = modifier) {
+        items(items = raceList) { race ->
+            RaceCard(assetId = R.drawable.race_dwarf, race = race)
+            Divider(color = Color.Black)
+        }
+    }
+```
+** remove scrolling modifier
 * use latest stable version of d20framework
   * DoD of d20framework
   * Release d20framework
