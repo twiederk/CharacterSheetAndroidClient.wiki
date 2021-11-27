@@ -32,6 +32,9 @@
   * d20csframework
     * `ItemServiceImpl.filterWeaponsByType` and `ItemServiceImpl.filterWeaponsByCombat` should not return weapons with weight of 0
     * new version of d20csframework
+* use latest stable version of d20framework
+  * DoD of d20framework
+  * Release d20framework
 
 
 # Know-How
