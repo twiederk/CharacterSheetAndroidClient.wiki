@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* add saves to DnD5e
+* [DONE] Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor* add saves to DnD5e
   * place next to combat view
   * requires class information about saving throws => database change
   * saves differ from DnDv35 and Pathfinder
@@ -13,8 +13,6 @@
 * [DONE] update dependencies
 * [DONE] remove deprecated plugin 'kotlin-android-extensions'
 * [DONE] configure Android Studio errors and warnings to 0
-* Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
-* remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
 * use LazyColumn for RaceList, Class and StarterBoxList
 ```
     LazyColumn(modifier = modifier) {
@@ -24,14 +22,11 @@
         }
     }
 ```
+* remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
 
 
 
 # ToDos
-* Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
-  * d20csframework
-    * `ItemServiceImpl.filterWeaponsByType` and `ItemServiceImpl.filterWeaponsByCombat` should not return weapons with weight of 0
-    * new version of d20csframework
 * use latest stable version of d20framework
   * DoD of d20framework
   * Release d20framework
