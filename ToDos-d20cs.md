@@ -13,7 +13,7 @@
 * [DONE] update dependencies
 * [DONE] remove deprecated plugin 'kotlin-android-extensions'
 * [DONE] configure Android Studio errors and warnings to 0
-* remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
+
 
 
 
