@@ -38,6 +38,7 @@
     }
 ```
 ** remove scrolling modifier
+* Bug: DnD5e the weapon sling has a weight of 0, so it isn't part of the starter packs
 * use latest stable version of d20framework
   * DoD of d20framework
   * Release d20framework
@@ -54,4 +55,4 @@
 
 
 # Ideas
-* Bug: DnD5e the weapon sling has a weight of 0, so it isn't part of the starter packs
+
