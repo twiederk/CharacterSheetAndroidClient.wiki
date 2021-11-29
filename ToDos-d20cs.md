@@ -1,12 +1,13 @@
 # Requirements
 ## Business
 * [DONE] Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
+* open new installation with DnD5e (change PreferenceServiceImpl.java:46)
 * add saves to DnD5e
   * place next to combat view
   * requires class information about saving throws => database change
   * saves differ from DnDv35 and Pathfinder
   * add button so throw saving throw
-* open new installation with DnD5e (change PreferenceServiceImpl.java:46)
+
 
 
 
