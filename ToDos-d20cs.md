@@ -1,6 +1,7 @@
 # Requirements
 ## Business
-* [DONE] Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor* add saves to DnD5e
+* [DONE] Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
+* add saves to DnD5e
   * place next to combat view
   * requires class information about saving throws => database change
   * saves differ from DnDv35 and Pathfinder
