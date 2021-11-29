@@ -13,31 +13,11 @@
 * [DONE] update dependencies
 * [DONE] remove deprecated plugin 'kotlin-android-extensions'
 * [DONE] configure Android Studio errors and warnings to 0
-* use LazyColumn for RaceList, Class and StarterBoxList
-```
-    LazyColumn(modifier = modifier) {
-        items(items = raceList) { race ->
-            RaceCard(assetId = R.drawable.race_dwarf, race = race)
-            Divider(color = Color.Black)
-        }
-    }
-```
 * remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
 
 
 
 # ToDos
-* use LazyColumn for RaceList, Class and StarterBoxList
-** is it possible to load the bitmaps outside the lazy column (before the loop?)
-```
-    LazyColumn(modifier = modifier) {
-        items(items = raceList) { race ->
-            RaceCard(assetId = R.drawable.race_dwarf, race = race)
-            Divider(color = Color.Black)
-        }
-    }
-```
-** remove scrolling modifier
 * Bug: DnD5e the weapon sling has a weight of 0, so it isn't part of the starter packs
 * use latest stable version of d20framework
   * DoD of d20framework
@@ -55,4 +35,5 @@
 
 
 # Ideas
+* use LazyColumn for StarterBoxList
 
