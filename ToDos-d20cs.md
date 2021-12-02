@@ -25,6 +25,8 @@
   * requires class information about saving throws => database change
   * saves differ from DnDv35 and Pathfinder
   * add button so throw saving throw
+* copy create_database.sql, dnd5e_phb_data.sql, dndv35_phb_data.sql, pathfinder_crb_data.sql to d20cs raw directory
+  * drop table in update scripts for dnd5e, dndv35 and pathfinder
 
 * use latest stable version of d20framework
   * DoD of d20framework
