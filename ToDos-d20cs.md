@@ -21,7 +21,6 @@
 
 # ToDos
 * add saves to DnD5e
-  * class Saves stores saves in a generic map<Save,Int>
   * enum save rename fortify to Strength, reflex to dexterity and will to constitution
   * enum Save extend by Intelligence, Wisdom, Charisma
   * rename columns in charakter table
@@ -32,10 +31,16 @@
     * int_misc_mod  INTEGER NOT NULL,
     * wil_misc_mod  INTEGER NOT NULL,
     * cha _misc_mod  INTEGER NOT NULL,
+  * all columns should have default 0
+  * add saves to DnD5e excel
+  * update sql scripts of DnD5e, Dndv35 and Pathfinder
+  * update class SqlCharacterDao with renamed and added columns
+  * class Saves stores saves in a generic map<Save,Int>
   * place next to combat view
   * requires class information about saving throws => database change
   * saves differ from DnDv35 and Pathfinder
   * add button so throw saving throw
+  * display saves in ClassScreen of DnD5e
 * copy create_database.sql, dnd5e_phb_data.sql, dndv35_phb_data.sql, pathfinder_crb_data.sql to d20cs raw directory
   * drop table in update scripts for dnd5e, dndv35 and pathfinder
 
