@@ -20,6 +20,12 @@
 
 
 # ToDos
+* add saves to DnD5e
+  * place next to combat view
+  * requires class information about saving throws => database change
+  * saves differ from DnDv35 and Pathfinder
+  * add button so throw saving throw
+
 * use latest stable version of d20framework
   * DoD of d20framework
   * Release d20framework
