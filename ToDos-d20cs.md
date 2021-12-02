@@ -22,15 +22,16 @@
 # ToDos
 * add saves to DnD5e
   * class Saves stores saves in a generic map<Save,Int>
-  * enum Save extend by Str, Dex, Con, Int, Wis, Cha
-  * do we need DnDv35Character, DnD5eCharacter and PathfinderCharacter?
-  * do we need DnDv35Saves, DnD5eSaves and PathfinderSaves?
-  * change columns in charakter table
-```
-fort_misc_mod  INTEGER NOT NULL,
-ref_misc_mod   INTEGER NOT NULL,
-will_misc_mod  INTEGER NOT NULL,
-```
+  * enum save rename fortify to Strength, reflex to dexterity and will to constitution
+  * enum Save extend by Intelligence, Wisdom, Charisma
+  * rename columns in charakter table
+    * str_misc_mod  INTEGER NOT NULL,
+    * dex_misc_mod  INTEGER NOT NULL,
+    * con_misc_mod  INTEGER NOT NULL,
+  * add columns in charakter table
+    * int_misc_mod  INTEGER NOT NULL,
+    * wil_misc_mod  INTEGER NOT NULL,
+    * cha _misc_mod  INTEGER NOT NULL,
   * place next to combat view
   * requires class information about saving throws => database change
   * saves differ from DnDv35 and Pathfinder
