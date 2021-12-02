@@ -21,6 +21,16 @@
 
 # ToDos
 * add saves to DnD5e
+  * class Saves stores saves in a generic map<Save,Int>
+  * enum Save extend by Str, Dex, Con, Int, Wis, Cha
+  * do we need DnDv35Character, DnD5eCharacter and PathfinderCharacter?
+  * do we need DnDv35Saves, DnD5eSaves and PathfinderSaves?
+  * change columns in charakter table
+```
+fort_misc_mod  INTEGER NOT NULL,
+ref_misc_mod   INTEGER NOT NULL,
+will_misc_mod  INTEGER NOT NULL,
+```
   * place next to combat view
   * requires class information about saving throws => database change
   * saves differ from DnDv35 and Pathfinder
