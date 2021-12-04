@@ -21,7 +21,6 @@
 
 # ToDos
 * add saves to DnD5e
-  * check why unit test DnDv35RuleServiceAmorClassTest is failing
   * add saves to Pathfinder, DnD5e excel
   * copy sql scripts to app project (create_database.sql)
   * update dndv35_phb_character.sql with INSERT INTO charakter statement of Belvador
