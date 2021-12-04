@@ -30,9 +30,13 @@
     * wil_misc_mod  INTEGER NOT NULL,
     * cha _misc_mod  INTEGER NOT NULL,
   * all columns should have default 0
+  * copy sql scripts to app project (create_database.sql)
   * add saves to DnD5e excel
   * update sql scripts of DnD5e, Dndv35 and Pathfinder
   * update class SqlCharacterDao with renamed and added columns
+  * test update script within unit test DnD5eDatabaseTest
+    * drop old unit test DnD5eDatabaseTest.getImageId_updateDatabaseWithCustomImage_customImagesHasUpdatedId
+  * create real SQLite database to fix unit test DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded
   * class Saves stores saves in a generic map<Save,Int>
   * place next to combat view
   * requires class information about saving throws => database change
