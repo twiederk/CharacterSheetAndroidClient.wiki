@@ -21,20 +21,11 @@
 
 # ToDos
 * add saves to DnD5e
-  * rename columns in charakter table
-    * str_misc_mod  INTEGER NOT NULL,
-    * dex_misc_mod  INTEGER NOT NULL,
-    * con_misc_mod  INTEGER NOT NULL,
-  * add columns in charakter table
-    * int_misc_mod  INTEGER NOT NULL,
-    * wil_misc_mod  INTEGER NOT NULL,
-    * cha _misc_mod  INTEGER NOT NULL,
-  * all columns should have default 0
+  * check why unit test DnDv35RuleServiceAmorClassTest is failing
+  * add saves to Pathfinder, DnD5e excel
   * copy sql scripts to app project (create_database.sql)
   * update dndv35_phb_character.sql with INSERT INTO charakter statement of Belvador
-  * add saves to DnD5e excel
-  * update sql scripts of DnD5e, Dndv35 and Pathfinder
-  * update class SqlCharacterDao with renamed and added columns
+  * create update sql scripts of DnD5e, Dndv35 and Pathfinder
   * test update script within unit test DnD5eDatabaseTest
     * drop old unit test DnD5eDatabaseTest.getImageId_updateDatabaseWithCustomImage_customImagesHasUpdatedId
   * create real SQLite database to fix unit test DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded
