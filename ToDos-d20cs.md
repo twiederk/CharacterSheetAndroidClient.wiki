@@ -21,8 +21,6 @@
 
 # ToDos
 * add saves to DnD5e
-  * enum save rename fortify to Strength, reflex to dexterity and will to constitution
-  * enum Save extend by Intelligence, Wisdom, Charisma
   * rename columns in charakter table
     * str_misc_mod  INTEGER NOT NULL,
     * dex_misc_mod  INTEGER NOT NULL,
@@ -41,6 +39,7 @@
   * saves differ from DnDv35 and Pathfinder
   * add button so throw saving throw
   * display saves in ClassScreen of DnD5e
+  * fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
 * copy create_database.sql, dnd5e_phb_data.sql, dndv35_phb_data.sql, pathfinder_crb_data.sql to d20cs raw directory
   * drop table in update scripts for dnd5e, dndv35 and pathfinder
 
