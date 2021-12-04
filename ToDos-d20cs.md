@@ -31,6 +31,7 @@
     * cha _misc_mod  INTEGER NOT NULL,
   * all columns should have default 0
   * copy sql scripts to app project (create_database.sql)
+  * update dndv35_phb_character.sql with INSERT INTO charakter statement of Belvador
   * add saves to DnD5e excel
   * update sql scripts of DnD5e, Dndv35 and Pathfinder
   * update class SqlCharacterDao with renamed and added columns
