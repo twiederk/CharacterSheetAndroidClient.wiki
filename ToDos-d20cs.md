@@ -56,4 +56,5 @@
 # Ideas
 * use LazyColumn for StarterBoxList
 * remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
+* support attribute bases saves in class administration
 
