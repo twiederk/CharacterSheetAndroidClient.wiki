@@ -21,9 +21,10 @@
 
 # ToDos
 * add saves to DnD5e
-  * add saves to Pathfinder, DnD5e excel
+  * add saves to DnD5e excel
   * copy sql scripts to app project (create_database.sql)
   * update dndv35_phb_character.sql with INSERT INTO charakter statement of Belvador
+  * update pathfinder_crb_character.sql with INSERT INTO charakter statement of Belvador
   * create update sql scripts of DnD5e, Dndv35 and Pathfinder
   * test update script within unit test DnD5eDatabaseTest
     * drop old unit test DnD5eDatabaseTest.getImageId_updateDatabaseWithCustomImage_customImagesHasUpdatedId
