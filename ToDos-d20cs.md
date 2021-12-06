@@ -21,18 +21,13 @@
 
 # ToDos
 * add saves to DnD5e
-  * add saves to classes in DnD5e excel
-  * copy sql scripts to app project (create_database.sql, dnd5e_phb_data.sql)
-  * update dnd5e_phb_character.sql with INSERT INTO charakter statement of Belvador
-  * update dndv35_phb_character.sql with INSERT INTO charakter statement of Belvador
-  * update pathfinder_crb_character.sql with INSERT INTO charakter statement of Belvador
+  * create real SQLite database to fix unit test DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded
   * create update sql scripts of DnD5e, Dndv35 and Pathfinder
     * rename save columns (strength, dexterity, constitution)
     * add save columns (intelligence, wisdom, charisma)
     * update classes in DnD5e
   * test update script within unit test DnD5eDatabaseTest
     * drop old unit test DnD5eDatabaseTest.getImageId_updateDatabaseWithCustomImage_customImagesHasUpdatedId
-  * create real SQLite database to fix unit test DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded
   * class Saves stores saves in a generic map<Save,Int>
   * place next to combat view
   * requires class information about saving throws => database change
