@@ -21,18 +21,10 @@
 
 # ToDos
 * add saves to DnD5e
-  * create update sql scripts of DnD5e, Dndv35 and Pathfinder
-    * rename save columns (strength, dexterity, constitution)
-    * add save columns (intelligence, wisdom, charisma)
-    * update classes in DnD5e
-  * test update script within unit test DnD5eDatabaseTest
-    * drop old unit test DnD5eDatabaseTest.getImageId_updateDatabaseWithCustomImage_customImagesHasUpdatedId
   * class Saves stores saves in a generic map<Save,Int>
-  * place next to combat view
-  * requires class information about saving throws => database change
-  * saves differ from DnDv35 and Pathfinder
-  * add button so throw saving throw
-  * display saves in ClassScreen of DnD5e
+  * display saves of DnD5e in character sheet (next to combat view)
+    * add button so throw saving throw
+  * display saves of DnD5e in activity which modifies the saves
   * fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
 * copy create_database.sql, dnd5e_phb_data.sql, dndv35_phb_data.sql, pathfinder_crb_data.sql to d20cs raw directory
   * drop table in update scripts for dnd5e, dndv35 and pathfinder
