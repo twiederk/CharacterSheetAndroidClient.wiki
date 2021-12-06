@@ -21,7 +21,6 @@
 
 # ToDos
 * add saves to DnD5e
-  * create real SQLite database to fix unit test DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded
   * create update sql scripts of DnD5e, Dndv35 and Pathfinder
     * rename save columns (strength, dexterity, constitution)
     * add save columns (intelligence, wisdom, charisma)
