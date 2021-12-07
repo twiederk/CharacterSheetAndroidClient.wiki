@@ -21,13 +21,10 @@
 
 # ToDos
 * add saves to DnD5e
-  * class Saves stores saves in a generic map<Save,Int>
   * display saves of DnD5e in character sheet (next to combat view)
     * add button so throw saving throw
   * display saves of DnD5e in activity which modifies the saves
   * fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
-* copy create_database.sql, dnd5e_phb_data.sql, dndv35_phb_data.sql, pathfinder_crb_data.sql to d20cs raw directory
-  * drop table in update scripts for dnd5e, dndv35 and pathfinder
 
 * use latest stable version of d20framework
   * DoD of d20framework
