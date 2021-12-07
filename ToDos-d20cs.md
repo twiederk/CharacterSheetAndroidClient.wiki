@@ -27,6 +27,7 @@
   * display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
   * display saves of DnD5e in activity which modifies the saves
   * fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
+* support attribute bases saves in class administration
 
 * use latest stable version of d20framework
   * DoD of d20framework
@@ -46,5 +47,4 @@
 # Ideas
 * use LazyColumn for StarterBoxList
 * remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
-* support attribute bases saves in class administration
-
+* DnDv35 and Pathfinder: Saves doesn't match attributes: Fortitude(Strength) => Constitution, Reflex(Dexterity) => Dexterity, Will(Constitution) => Wisdom (see AbstractRuleServiceImpl.getSaveAttributeModifier)
