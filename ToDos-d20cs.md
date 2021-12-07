@@ -15,9 +15,9 @@
 
 
 # ToDos
-* Combat Panel is to large, because of the text: "Proficiency bonus" => "Proficiency"
-* fix color of odd and even rows
 * check button to perform a save
+  * heading for DieRoll is wrong
+  * DieRoll is missing for intelligence, wisdom and charisma save
 * DnD5e calculate saves with proficiency
 * display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
 * display saves of DnD5e in activity which modifies the saves
