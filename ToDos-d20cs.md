@@ -18,6 +18,7 @@
 * Combat Panel is to large, because of the text: "Proficiency bonus" => "Proficiency"
 * fix color of odd and even rows
 * check button to perform a save
+* DnD5e calculate saves with proficiency
 * display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
 * display saves of DnD5e in activity which modifies the saves
 * fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
