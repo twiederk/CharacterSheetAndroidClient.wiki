@@ -3,11 +3,6 @@
 * [DONE] Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
 * [DONE] open new installation with DnD5e (change PreferenceServiceImpl.java:46)
 * add saves to DnD5e
-  * place next to combat view
-  * requires class information about saving throws => database change
-  * saves differ from DnDv35 and Pathfinder
-  * add button so throw saving throw
-
 
 
 
@@ -20,15 +15,13 @@
 
 
 # ToDos
-* add saves to DnD5e
-  * Combat Panel is to large, because of the text: "Proficiency bonus" => "Proficiency"
-  * fix color of odd and even rows
-  * check button to perform a save
-  * display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
-  * display saves of DnD5e in activity which modifies the saves
-  * fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
+* Combat Panel is to large, because of the text: "Proficiency bonus" => "Proficiency"
+* fix color of odd and even rows
+* check button to perform a save
+* display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
+* display saves of DnD5e in activity which modifies the saves
+* fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
 * support attribute bases saves in class administration
-
 * use latest stable version of d20framework
   * DoD of d20framework
   * Release d20framework
