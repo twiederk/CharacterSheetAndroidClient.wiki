@@ -15,9 +15,6 @@
 
 
 # ToDos
-* check button to perform a save
-  * heading for DieRoll is wrong
-  * DieRoll is missing for intelligence, wisdom and charisma save
 * DnD5e calculate saves with proficiency
 * DRY: refactor DnD5eSavePanel.setSave()
 * display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
