@@ -21,8 +21,10 @@
 
 # ToDos
 * add saves to DnD5e
-  * display saves of DnD5e in character sheet (next to combat view)
-    * add button so throw saving throw
+  * Combat Panel is to large, because of the text: "Proficiency bonus" => "Proficiency"
+  * fix color of odd and even rows
+  * check button to perform a save
+  * display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
   * display saves of DnD5e in activity which modifies the saves
   * fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
 
