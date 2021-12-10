@@ -15,12 +15,8 @@
 
 
 # ToDos
-* DnD5e calculate saves with proficiency
 * refactor DnDv35RuleServiceSavingThrowTest
-  * remove inheritance
-  * use AssertJ
   * use Triple A (separate all tests)
-* convert 
 * DRY: refactor DnD5eSavePanel.setSave()
 * display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
 * display saves of DnD5e in activity which modifies the saves
