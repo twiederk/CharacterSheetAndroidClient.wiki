@@ -15,7 +15,6 @@
 
 
 # ToDos
-* DRY: refactor DnD5eSavePanel.setSave()
 * display saves of DnD5e in activity which modifies the saves
 * display fortitude, reflex and will on DnDv35 DieRoll
 * support attribute bases saves in class administration
