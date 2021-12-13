@@ -15,11 +15,19 @@
 
 
 # ToDos
-* display saves of DnD5e in activity which modifies the saves
+* EditSaveActivity
+  * DnD5e
+    * rename base column to prof
+    * display proper proficiency in former base column
+  * DnDv35
+    * display proper save names fortitude, reflex and will
+    * check if proper attributes are displayed
+    * check if modifier is saved to proper save_attribute column
 * display fortitude, reflex and will on DnDv35 DieRoll
 * display fortitude, reflex and will in ClassScreen for DnDv35
   * fix ClassScreenComposeTest.display_classScreenDnDv35()
 * support attribute bases saves in class administration
+* DnDv35 and Pathfinder: Saves doesn't match attributes: Fortitude(Strength) => Constitution, Reflex(Dexterity) => Dexterity, Will(Constitution) => Wisdom (see AbstractRuleServiceImpl.getSaveAttributeModifier)
 * use latest stable version of d20framework
   * DoD of d20framework
   * Release d20framework
@@ -38,4 +46,3 @@
 # Ideas
 * use LazyColumn for StarterBoxList
 * remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
-* DnDv35 and Pathfinder: Saves doesn't match attributes: Fortitude(Strength) => Constitution, Reflex(Dexterity) => Dexterity, Will(Constitution) => Wisdom (see AbstractRuleServiceImpl.getSaveAttributeModifier)
