@@ -16,9 +16,8 @@
 
 # ToDos
 * DRY: refactor DnD5eSavePanel.setSave()
-* display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
 * display saves of DnD5e in activity which modifies the saves
-* fix display of saves in ClassScreen of DnDv35 (ClassScreenComposeTest.display_classScreenDnDv35())
+* display fortitude, reflex and will on DnDv35 DieRoll
 * support attribute bases saves in class administration
 * use latest stable version of d20framework
   * DoD of d20framework
