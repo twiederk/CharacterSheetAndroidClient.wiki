@@ -15,8 +15,6 @@
 
 
 # ToDos
-* refactor DnDv35RuleServiceSavingThrowTest
-  * use Triple A (separate all tests)
 * DRY: refactor DnD5eSavePanel.setSave()
 * display fortitude, reflex and will in DnDv35SavePanel with proper label and only the three saves
 * display saves of DnD5e in activity which modifies the saves
