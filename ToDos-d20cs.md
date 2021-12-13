@@ -15,7 +15,9 @@
 
 
 # ToDos
+* In DnDv35SaveEditPanelEspressoTest check if attributes intelligence, wisdom and charisma are hidden.
 * EditSaveActivity
+  * DRY: DnD5e- and DnDv35SaveEditPanel (use AbstractSaveEditPanel)
   * DnD5e
     * rename base column to prof
     * display proper proficiency in former base column
