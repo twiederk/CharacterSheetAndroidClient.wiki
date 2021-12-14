@@ -17,7 +17,6 @@
 # ToDos
 * EditSaveActivity
   * DnD5e
-    * rename base column to prof
     * display proper proficiency in former base column
   * DnDv35
     * display proper save names fortitude, reflex and will
