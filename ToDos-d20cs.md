@@ -16,10 +16,6 @@
 
 
 # ToDos
-* EditSaveActivity
-  * DnDv35
-    * check if modifier is saved to proper save_attribute column
-* DnDv35 and Pathfinder: Saves doesn't match attributes: Fortitude(Strength) => Constitution, Reflex(Dexterity) => Dexterity, Will(Constitution) => Wisdom (see AbstractRuleServiceImpl.getSaveAttributeModifier)
 * display fortitude, reflex and will on DnDv35 DieRoll
 * display fortitude, reflex and will in ClassScreen for DnDv35
   * fix ClassScreenComposeTest.display_classScreenDnDv35()
@@ -42,3 +38,7 @@
 # Ideas
 * use LazyColumn for StarterBoxList
 * remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
+* DnDv35 and Pathfinder: Saves doesn't match attributes (see AbstractRuleServiceImpl.getSaveAttributeModifier)
+  * Fortitude(Strength) => Constitution
+  * Reflex(Dexterity) => Dexterity
+  * Will(Constitution) => Wisdom
