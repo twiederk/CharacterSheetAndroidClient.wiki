@@ -3,6 +3,7 @@
 * [DONE] Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
 * [DONE] open new installation with DnD5e (change PreferenceServiceImpl.java:46)
 * add saves to DnD5e
+* update copyright in app and homepage
 
 
 
