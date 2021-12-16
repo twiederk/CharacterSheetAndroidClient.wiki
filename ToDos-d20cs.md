@@ -17,8 +17,6 @@
 
 # ToDos
 * add tests
-  * DnD5eAndroidDisplayService.getSave()
-  * DnDv35AndroidDisplayService.getSave()
   * GameSystemLoader.getDisplayService()
     * maybe we can create a ServiceFactory for getDisplayService and getRuleService
 * display fortitude, reflex and will in ClassScreen for DnDv35
