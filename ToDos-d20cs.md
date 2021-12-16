@@ -18,8 +18,6 @@
 # ToDos
 * EditSaveActivity
   * DnDv35
-    * display heading base in save_proficiency column
-    * display proper save names fortitude, reflex and will
     * check if proper attributes are displayed
     * check if modifier is saved to proper save_attribute column
 * DnDv35 and Pathfinder: Saves doesn't match attributes: Fortitude(Strength) => Constitution, Reflex(Dexterity) => Dexterity, Will(Constitution) => Wisdom (see AbstractRuleServiceImpl.getSaveAttributeModifier)
