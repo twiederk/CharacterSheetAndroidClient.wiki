@@ -16,12 +16,10 @@
 
 
 # ToDos
-* add tests
-  * GameSystemLoader.getDisplayService()
-    * maybe we can create a ServiceFactory for getDisplayService and getRuleService
+* pull from repo
+  * check if unit and instrumented tests are green
 * display fortitude, reflex and will in ClassScreen for DnDv35
   * fix ClassScreenComposeTest.display_classScreenDnDv35()
-* support attribute bases saves in class administration
 * use latest stable version of d20framework
   * DoD of d20framework
   * Release d20framework
@@ -44,3 +42,4 @@
   * Fortitude(Strength) => Constitution
   * Reflex(Dexterity) => Dexterity
   * Will(Constitution) => Wisdom
+* support attribute bases saves in class administration
