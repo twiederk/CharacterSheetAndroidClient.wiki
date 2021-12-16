@@ -16,7 +16,6 @@
 
 
 # ToDos
-* fix test DnDv35SaveEditActivityEspressoTest.onCreate()
 * display fortitude, reflex and will in ClassScreen for DnDv35
   * fix ClassScreenComposeTest.display_classScreenDnDv35()
 * support attribute bases saves in class administration
