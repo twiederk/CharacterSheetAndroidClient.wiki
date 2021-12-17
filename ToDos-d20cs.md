@@ -16,10 +16,10 @@
 
 
 # ToDos
-* pull from repo
-  * check if unit and instrumented tests are green
 * display fortitude, reflex and will in ClassScreen for DnDv35
   * fix ClassScreenComposeTest.display_classScreenDnDv35()
+  * fix compile errors
+  * add getDisplaySaves to ClassScreenViewModel
 * support attribute bases saves in class administration
 * use latest stable version of d20framework
   * DoD of d20framework
