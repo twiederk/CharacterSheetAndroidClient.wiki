@@ -42,4 +42,5 @@
   * Will(Constitution) => Wisdom
 * Bug: ClassScreen crashes when attribute of save is not supported by game system. Example: Save.CHARISMA for DnDv35
 * Bug: Race- and ClassScreen talkes long to render when another item is selected
+* Bug: In table charakter the columns fort_misc_mod, ref_misc_mod and will_misc_mod still exist in updated databases
 
