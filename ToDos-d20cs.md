@@ -2,8 +2,9 @@
 ## Business
 * [DONE] Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
 * [DONE] open new installation with DnD5e (change PreferenceServiceImpl.java:46)
-* add saves to DnD5e
-* update copyright in app and homepage
+* [DONE] add saves to DnD5e
+* [DONE] update copyright in app
+* update copyright in homepage
 
 
 
@@ -16,8 +17,6 @@
 
 
 # ToDos
-* run instrumented tests
-* support all attribute saves in class administration
 * use latest stable version of d20framework
   * DoD of d20framework
   * Release d20framework
@@ -40,3 +39,6 @@
   * Fortitude(Strength) => Constitution
   * Reflex(Dexterity) => Dexterity
   * Will(Constitution) => Wisdom
+* Bug: ClassScreen crashes when attribute of save is not supported by game system. Example: Save.CHARISMA for DnDv35
+* Bug: Race- and ClassScreen talkes long to render when another item is selected
+
