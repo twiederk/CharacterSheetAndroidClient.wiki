@@ -16,7 +16,6 @@
 
 
 # ToDos
-* run unit tests
 * run instrumented tests
 * support all attribute saves in class administration
 * use latest stable version of d20framework
