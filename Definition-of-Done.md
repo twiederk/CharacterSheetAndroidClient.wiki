@@ -3,9 +3,9 @@
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-  * unit tests: 196 / 196
-  * coverage: Class: 24% | Method: 9% | Line: 8% (com.android.ash.charactersheet)
-  * instrumented tests: 263 / 263
+  * unit tests: 200 / 200
+  * coverage: Class: 25% | Method: 9% | Line: 8% (com.android.ash.charactersheet)
+  * instrumented tests: 267 / 267
 * squashed to one commit
 * merged into master branch!!!
   * AFTER MERGE: deleted feature branch
