@@ -17,9 +17,8 @@
 
 
 # ToDos
-* use latest stable version of d20framework
-  * DoD of d20framework
-  * Release d20framework
+* DoD
+* Publish
 
 
 # Know-How
