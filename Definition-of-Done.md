@@ -1,8 +1,4 @@
 * inspect code (scope: No SQL)
-  * Android: 87 warnings
-  * Java 28 warnings
-  * Proofreading 68 typos
-  * XML 6 warnings
 * number of @SuppressWarnings: 33
 * check release notes in strings.xml
 * all code changes committed
