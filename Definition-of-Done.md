@@ -3,7 +3,7 @@
   * Java 28 warnings
   * Proofreading 68 typos
   * XML 6 warnings
-* number of @SuppressWarnings: 11
+* number of @SuppressWarnings: 33
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
