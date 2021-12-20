@@ -18,7 +18,6 @@
 
 # ToDos
 * Bug: ClassScreen crashes when attribute of save is not supported by game system. Example: Save.CHARISMA for DnDv35
-* Bug: Race- and ClassScreen talkes long to render when another item is selected
 * update copyright in homepage
 
 
