@@ -18,7 +18,9 @@
 # ToDos
 * send Know-How links to OnlineKnowHowList project
 * move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
-* Publish
+* add effort query (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb)
+* update release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
+* add new version statistics (C:\Daten\projects\DnDFramework\Vertrieb\Statistik.xlsx)
 
 
 
