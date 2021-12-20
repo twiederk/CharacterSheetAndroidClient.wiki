@@ -1,22 +1,12 @@
 # Requirements
 ## Business
-* [DONE] Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
-* [DONE] open new installation with DnD5e (change PreferenceServiceImpl.java:46)
-* [DONE] add saves to DnD5e
-* [DONE] update copyright in app and homepage
-
 
 
 ## Technical
-* [DONE] update dependencies
-* [DONE] remove deprecated plugin 'kotlin-android-extensions'
-* [DONE] configure Android Studio errors and warnings to 0
-
 
 
 
 # ToDos
-* turned requirements into features of version (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
 * send Know-How links to OnlineKnowHowList project
 * move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 
