@@ -17,6 +17,8 @@
 
 
 # ToDos
+* DoD
+* Publish
 * update copyright in homepage
 
 
