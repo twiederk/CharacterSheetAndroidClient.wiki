@@ -9,9 +9,9 @@
 * check version
 
 = Update to new version
-`createBundle 4.9.0`
+`createBundle 4.9.1`
 
-`install 4.9.0`
+`install 4.9.1`
 
 = Test
 * start new version
