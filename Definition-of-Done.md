@@ -5,7 +5,7 @@
 * all unit and instrumentation tests are green
   * unit tests: 200 / 200
   * coverage: Class: 25% | Method: 9% | Line: 8% (com.android.ash.charactersheet)
-  * instrumented tests: 267 / 267
+  * instrumented tests: 269 / 269
 * squashed to one commit
 * merged into master branch!!!
   * AFTER MERGE: deleted feature branch
