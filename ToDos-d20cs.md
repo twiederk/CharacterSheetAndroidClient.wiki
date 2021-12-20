@@ -23,11 +23,6 @@
 
 
 # Ideas
-* use LazyColumn for StarterBoxList
-* remove Backup To Cloud from app test with https://developer.android.com/guide/topics/data/autobackup
-* DnDv35 and Pathfinder: Saves doesn't match attributes (see AbstractRuleServiceImpl.getSaveAttributeModifier)
-  * Fortitude(Strength) => Constitution
-  * Reflex(Dexterity) => Dexterity
-  * Will(Constitution) => Wisdom
+
 
 
