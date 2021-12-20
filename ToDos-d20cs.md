@@ -17,7 +17,6 @@
 
 
 # ToDos
-* Bug: ClassScreen crashes when attribute of save is not supported by game system. Example: Save.CHARISMA for DnDv35
 * update copyright in homepage
 
 
