@@ -7,21 +7,11 @@
 
 
 # ToDos
-* send Know-How links to OnlineKnowHowList project
 
 
 
 # Know-How
-* [A Compose state of mind: Using Jetpack Compose's automatic state observation](https://www.youtube.com/watch?v=rmv2ug-wW4U)
-* [Jetpack Compose basics code-along](https://www.youtube.com/watch?v=k3jvNqj4m08)
-* [Pair Programming – The Most Extreme XP Practice](https://www.davefarley.net/?p=214)
-* [Migrate from Kotlin synthetics to Jetpack view binding](https://developer.android.com/topic/libraries/view-binding/migration#groovy)
-* [3D Dungeon Code Walkthrough in Under 15 Minutes - Godot 3.4](https://www.youtube.com/watch?v=6yqObNCkiiY&list=WL&index=2)
-* [3D Dungeon Source Code](https://github.com/uheartbeast/3d-dungeon)
 
 
 
 # Ideas
-
-
-
