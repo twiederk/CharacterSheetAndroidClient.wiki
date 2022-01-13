@@ -1,12 +1,33 @@
 # Requirements
 ## Business
+* add spells to DnD5e
+  * KnownSpellPageFragment
+  * SpellSlotPageFragment
+
 
 
 ## Technical
+* remove one deprecation warning per release (@SuppressWarnings("deprecation"))
+* update dependencies
+* add firebase to CharacterCreater Activity and its screens (Class, Race, Appearance, AbilityScores, Equipment).
 
 
 
 # ToDos
+* KnownSpellPageFragment
+** add bard spells
+** add cleric spells
+** add druid spells
+** add paladin spells
+** add ranger spells
+** add sorcerer spells
+** add warlock spells
+** add wizard spells
+** required by SpellSlotPageFragment
+** requires update of rules in SpellService
+* SpellSlotPageFragment
+** required by KnownSpellPageFragment
+** requires update of rules in SpellService
 
 
 
@@ -16,4 +37,4 @@
 
 
 # Ideas
-* Add firebase to CharacterCreater Activity and its screens (Class, Race, Appearance, AbilityScores, Equipment).
+
