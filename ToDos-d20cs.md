@@ -15,19 +15,19 @@
 
 # ToDos
 * KnownSpellPageFragment
-** add bard spells
-** add cleric spells
-** add druid spells
-** add paladin spells
-** add ranger spells
-** add sorcerer spells
-** add warlock spells
-** add wizard spells
-** required by SpellSlotPageFragment
-** requires update of rules in SpellService
+  *  add bard spells
+  *  add cleric spells
+  *  add druid spells
+  *  add paladin spells
+  *  add ranger spells
+  *  add sorcerer spells
+  *  add warlock spells
+  *  add wizard spells
+  *  required by SpellSlotPageFragment
+  *  requires update of rules in SpellService
 * SpellSlotPageFragment
-** required by KnownSpellPageFragment
-** requires update of rules in SpellService
+  *  required by KnownSpellPageFragment
+  *  requires update of rules in SpellService
 
 
 
