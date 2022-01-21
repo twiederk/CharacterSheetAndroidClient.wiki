@@ -35,6 +35,7 @@
 * [Jetpack Compose State Guideline](https://medium.com/@takahirom/jetpack-compose-state-guideline-494d467b6e76)
 * [Introducing Compose for Desktop | Brighton Kotlin](https://www.youtube.com/watch?v=q8G6nzGhSEE)
 * [HTTP Client - Secret Weapon for Web Service Testing](https://www.youtube.com/watch?v=VMUaOZ6kvJ0)
+* [5e SRD](https://www.5esrd.com/)
 
 
 
