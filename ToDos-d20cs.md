@@ -14,6 +14,9 @@
 
 
 # ToDos
+* use latest version of d20framework
+* remove enum Range
+* remove AbstractAndroidDisplayService.getDisplayRange
 * KnownSpellPageFragment
   *  add bard spells
   *  add cleric spells
