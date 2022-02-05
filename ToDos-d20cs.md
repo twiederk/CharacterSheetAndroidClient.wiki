@@ -3,6 +3,7 @@
 * add spells to DnD5e
   * KnownSpellPageFragment
   * SpellSlotPageFragment
+* Bug fix: Fixed proficiency bonus calculation for character level 4, 8, 12, 16 and 20.
 
 
 
