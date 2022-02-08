@@ -37,6 +37,7 @@
 
 # Know-How
 * [Jetpack Compose State Guideline](https://medium.com/@takahirom/jetpack-compose-state-guideline-494d467b6e76)
+* [Correlating Jetpack Compose Side Effects](https://medium.com/mobile-app-development-publication/correlating-jetpack-compose-side-effects-6cb1a1d54193)
 * [Introducing Compose for Desktop | Brighton Kotlin](https://www.youtube.com/watch?v=q8G6nzGhSEE)
 * [HTTP Client - Secret Weapon for Web Service Testing](https://www.youtube.com/watch?v=VMUaOZ6kvJ0)
 * [5e SRD](https://www.5esrd.com/)
