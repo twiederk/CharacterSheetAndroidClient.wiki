@@ -42,7 +42,7 @@
 * [HTTP Client - Secret Weapon for Web Service Testing](https://www.youtube.com/watch?v=VMUaOZ6kvJ0)
 * [5e SRD](https://www.5esrd.com/)
 * [Best FREE Game Development Tools 2022](https://www.youtube.com/watch?v=fdLgLoOLdjs)
-
+* [HttpMessageNotWritableException: No Converter for [class …] With Preset Content-Type](https://www.baeldung.com/spring-no-converter-with-preset)
 
 
 # Ideas
