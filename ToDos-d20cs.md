@@ -32,6 +32,8 @@
 * SpellSlotPageFragment
   *  required by KnownSpellPageFragment
   *  requires update of rules in SpellService
+* check display of spells containing tables in description
+
 
 
 
