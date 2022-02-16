@@ -15,7 +15,6 @@
 
 
 # ToDos
-* use latest version of d20framework
 * remove enum Range
 * remove AbstractAndroidDisplayService.getDisplayRange
 * KnownSpellPageFragment
@@ -33,7 +32,7 @@
   *  required by KnownSpellPageFragment
   *  requires update of rules in SpellService
 * check display of spells containing tables in description
-
+* use latest stable version of d20framework
 
 
 
