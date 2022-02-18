@@ -46,5 +46,7 @@
 * [HttpMessageNotWritableException: No Converter for [class …] With Preset Content-Type](https://www.baeldung.com/spring-no-converter-with-preset)
 * [Android Testing - Write better tests with the new testing guidance](https://android-developers.googleblog.com/2022/02/write-better-tests-with-new-testing.html?m=1)
 
-# Ideas
 
+
+# Ideas
+* add feedback button to CharacterListActivity
