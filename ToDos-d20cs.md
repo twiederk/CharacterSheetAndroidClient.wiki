@@ -13,7 +13,6 @@
 
 
 # ToDos
-* update dependencies
 * KnownSpellPageFragment
   *  add bard spells
   *  add cleric spells
