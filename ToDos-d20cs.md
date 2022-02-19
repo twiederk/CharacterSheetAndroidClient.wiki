@@ -8,14 +8,14 @@
 
 
 ## Technical
-* remove one deprecation warning per release (@SuppressWarnings("deprecation"))
 * update dependencies
-* add firebase to CharacterCreater Activity and its screens (Class, Race, Appearance, AbilityScores, Equipment).
 
 
 
 # ToDos
 * remove enum Range
+* upgrade Gradle Plugin
+* update dependencies
 * remove AbstractAndroidDisplayService.getDisplayRange
 * KnownSpellPageFragment
   *  add bard spells
@@ -51,3 +51,4 @@
 # Ideas
 * add feedback button to CharacterListActivity
 * contact Timothy (Styx) and ask about streaming
+* add firebase to CharacterCreater Activity and its screens (Class, Race, Appearance, AbilityScores, Equipment).
