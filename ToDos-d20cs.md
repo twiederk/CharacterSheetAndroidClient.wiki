@@ -13,7 +13,6 @@
 
 
 # ToDos
-* remove enum Range
 * upgrade Gradle Plugin
 * update dependencies
 * remove AbstractAndroidDisplayService.getDisplayRange
