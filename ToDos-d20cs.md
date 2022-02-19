@@ -13,9 +13,7 @@
 
 
 # ToDos
-* upgrade Gradle Plugin
 * update dependencies
-* remove AbstractAndroidDisplayService.getDisplayRange
 * KnownSpellPageFragment
   *  add bard spells
   *  add cleric spells
@@ -32,6 +30,7 @@
   *  requires update of rules in SpellService
 * check display of spells containing tables in description
 * use latest stable version of d20framework
+* perform update test
 
 
 
