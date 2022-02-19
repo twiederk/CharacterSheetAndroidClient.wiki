@@ -50,3 +50,4 @@
 
 # Ideas
 * add feedback button to CharacterListActivity
+* contact Timothy (Styx <timm3r5@gmail.com>) and ask about streaming
