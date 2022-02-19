@@ -32,8 +32,8 @@
 
 # Ideas
 * add feedback button to CharacterListActivity
-** check framework for feedback (firebase, google, rating api)
-** promo code for feedback
-** ask Saskia
+  * check framework for feedback (firebase, google, rating api)
+  * promo code for feedback
+  * ask Saskia
 * contact Timothy (Styx) and ask about streaming
 * add firebase to CharacterCreater Activity and its screens (Class, Race, Appearance, AbilityScores, Equipment).
