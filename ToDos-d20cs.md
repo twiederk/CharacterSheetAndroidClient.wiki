@@ -33,6 +33,7 @@
 # Ideas
 * add feedback button to CharacterListActivity
   * check framework for feedback (firebase, google, rating api)
+    * search query: `android feedback library`
   * promo code for feedback
   * ask Saskia
 * contact Timothy (Styx) and ask about streaming
