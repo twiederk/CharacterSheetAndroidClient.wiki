@@ -13,9 +13,8 @@
 
 
 # ToDos
-* check display of spells containing tables in description
-* use latest stable version of d20framework
 * perform update test
+* use latest stable version of d20framework
 
 
 
@@ -33,5 +32,8 @@
 
 # Ideas
 * add feedback button to CharacterListActivity
+** check framework for feedback (firebase, google, rating api)
+** promo code for feedback
+** ask Saskia
 * contact Timothy (Styx) and ask about streaming
 * add firebase to CharacterCreater Activity and its screens (Class, Race, Appearance, AbilityScores, Equipment).
