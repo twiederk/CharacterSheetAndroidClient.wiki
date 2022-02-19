@@ -1,32 +1,18 @@
 # Requirements
 ## Business
 * add spells to DnD5e
-  * KnownSpellPageFragment
-  * SpellSlotPageFragment
-* Bug fix: Fixed proficiency bonus calculation for character level 4, 8, 12, 16 and 20.
+  * [DONE] KnownSpellPageFragment
+  * [DONE] SpellSlotPageFragment
+* [DONE] Bug fix: Fixed proficiency bonus calculation for character level 4, 8, 12, 16 and 20.
 
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 
 
 
 # ToDos
-* KnownSpellPageFragment
-  *  add bard spells
-  *  add cleric spells
-  *  add druid spells
-  *  add paladin spells
-  *  add ranger spells
-  *  add sorcerer spells
-  *  add warlock spells
-  *  add wizard spells
-  *  required by SpellSlotPageFragment
-  *  requires update of rules in SpellService
-* SpellSlotPageFragment
-  *  required by KnownSpellPageFragment
-  *  requires update of rules in SpellService
 * check display of spells containing tables in description
 * use latest stable version of d20framework
 * perform update test
