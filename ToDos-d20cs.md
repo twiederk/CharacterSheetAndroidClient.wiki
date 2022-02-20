@@ -30,6 +30,8 @@
 
 
 # Ideas
+* check restore of db with Android 11
+  * when necessary add restore button like in ABR
 * add feedback button to CharacterListActivity
   * check framework for feedback (firebase, google, rating api)
     * search query: `android feedback library`
