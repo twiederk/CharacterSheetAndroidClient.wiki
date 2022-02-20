@@ -13,7 +13,6 @@
 
 
 # ToDos
-* perform update test
 * use latest stable version of d20framework
 
 
