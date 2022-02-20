@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* [DONE] add spells to DnD5e
+* [DONE] Added DnD5e spells
 * [DONE] Bug fix: Fixed proficiency bonus calculation for character level 4, 8, 12, 16 and 20.
 
 
