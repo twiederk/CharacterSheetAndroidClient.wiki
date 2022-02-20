@@ -34,6 +34,8 @@
 * add feedback button to CharacterListActivity
   * check framework for feedback (firebase, google, rating api)
     * search query: `android feedback library`
+    * http://maoni.rm3l.org/ (https://github.com/rm3l/maoni)
+    * https://github.com/pavelsust/Feedback
   * promo code for feedback
   * ask Saskia
 * contact Timothy (Styx) and ask about streaming
