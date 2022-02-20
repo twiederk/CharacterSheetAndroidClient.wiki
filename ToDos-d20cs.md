@@ -43,3 +43,5 @@
 * contact Timothy (Styx) and ask about streaming
 * add firebase to CharacterCreater Activity and its screens (Class, Race, Appearance, AbilityScores, Equipment).
 * Bug: DnD5e: if a spell slot is cast and you press the rest button. The spell slot looks like a cast empty spell.
+* clean up backlog of d20framework and d20cs
+* clean up release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
