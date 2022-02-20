@@ -1,8 +1,6 @@
 # Requirements
 ## Business
-* add spells to DnD5e
-  * [DONE] KnownSpellPageFragment
-  * [DONE] SpellSlotPageFragment
+* [DONE] add spells to DnD5e
 * [DONE] Bug fix: Fixed proficiency bonus calculation for character level 4, 8, 12, 16 and 20.
 
 
@@ -13,7 +11,8 @@
 
 
 # ToDos
-* use latest stable version of d20framework
+* DoD
+* Release
 
 
 
