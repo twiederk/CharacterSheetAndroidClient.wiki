@@ -5,20 +5,17 @@
 
 
 ## Technical
-* clean up release plan
-* clean up backlog of d20framework and d20cs 
-* clean up versions of d20framework and d20cs 
+* [DONE] clean up release plan
+* clean up versions of d20framework
+* clean up versions of d20cs 
+* clean up backlog of d20framework
+* clean up backlog of d20cs 
 * remove one deprecation warning per release (@SuppressWarnings("deprecation"))
 * update dependencies
 
 
 
 # ToDos
-* clean up release plan
-  * rename doc file to archive
-  * clean up release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
-  * ReleasePlan.xls to wiki
-  * update DoD
 * clean up d20framework versions
   * rename doc file to archive
   * create version page in github
