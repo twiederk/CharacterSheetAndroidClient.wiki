@@ -1,4 +1,5 @@
-|Feature        | DnD5e | Creator | Sheet |Size |
-|---------------|-------|---------|-------|-----|
-| skills tab    | *     | -       | -     | M   |
-| body tab      | -     | -       | *     | L   |
+|Feature        | DnD5e | DnDv35 | Pathfinder | Creator | Sheet |Size |
+|---------------|-------|--------|------------|---------|-------|-----|
+| feedback      | *     | *      | *          | -       | -     | S   |
+| skills tab    | *     | -      | -          | -       | -     | M   |
+| body tab      | -     | -      | *          | -       | -     | L   |
