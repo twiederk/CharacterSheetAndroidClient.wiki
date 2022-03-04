@@ -13,6 +13,16 @@
 
 
 # ToDos
+* clean up versions
+  * rename doc file to archive
+  * create version page in github
+  * create table with version number, release date, features and effort
+  * remove effort page from statistics.xml
+  * enter versions
+* clean up release plan
+  * clean up release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
+  * ReleasePlan.xls to wiki
+* clean up backlog
 * add feedback button to CharacterListActivity
   * check framework for feedback (firebase, google, rating api) 
     * search query: android feedback library 
@@ -21,9 +31,7 @@
   * promo code for feedback
   * ask Saskia
   * contact Timothy (Styx) and ask about streaming 
-* clean up release plan
-  * clean up release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
-  * ReleasePlan.xls to wiki
+
 * move wiki page Character Creator from d20framework wiki to d20cs wiki
 * move *.doc files from d20cs to wiki
 
