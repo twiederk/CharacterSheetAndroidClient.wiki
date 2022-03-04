@@ -16,6 +16,7 @@
 
 
 # ToDos
+* DoR
 * add feedback button to CharacterListActivity
   * check framework for feedback (firebase, google, rating api) 
     * search query: android feedback library 
@@ -24,9 +25,6 @@
   * promo code for feedback
   * ask Saskia
   * contact Timothy (Styx) and ask about streaming 
-
-* move wiki page Character Creator from d20framework wiki to d20cs wiki
-
 
 
 
