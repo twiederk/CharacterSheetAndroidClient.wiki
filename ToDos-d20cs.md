@@ -13,16 +13,31 @@
 
 
 # ToDos
-* clean up versions
+* clean up release plan
+  * rename doc file to archive
+  * clean up release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
+  * ReleasePlan.xls to wiki
+  * update DoD
+* clean up d20framework versions
   * rename doc file to archive
   * create version page in github
   * create table with version number, release date, features and effort
   * remove effort page from statistics.xml
   * enter versions
-* clean up release plan
-  * clean up release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
-  * ReleasePlan.xls to wiki
-* clean up backlog
+  * update DoD
+* clean up d20framework backlog
+  * rename doc file to archive
+  * update DoD
+* clean up d20cs versions
+  * rename doc file to archive
+  * create version page in github
+  * create table with version number, release date, features and effort
+  * remove effort page from statistics.xml
+  * enter versions
+  * update DoD
+* clean up d20cs backlog
+  * rename doc file to archive
+  * update DoD
 * add feedback button to CharacterListActivity
   * check framework for feedback (firebase, google, rating api) 
     * search query: android feedback library 
