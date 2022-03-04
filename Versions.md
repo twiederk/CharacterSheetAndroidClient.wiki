@@ -1,7 +1,7 @@
 # Versions
 
 | Version | Date | Effort | Features |
-|--:|--:|--:|---|
+|--:|---|--:|---|
 |4.10.0|20.02.2022|38|* Added spells for Dungeon & Dragons 5th edition.<br>* Bug fix: Fixed proficiency bonus calculation for character level 4, 8, 12, 16 and 20.|
 |4.9.x|20.12.2021|24|* Added saves for Dungeon & Dragons 5th edition.<br>* Bug fix: contain only weapons with positive weight in starter packs.|
 |4.8.0|17.11.2021|15|* Added class selection screen to character creator.|
