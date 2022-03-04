@@ -5,8 +5,9 @@
 
 
 ## Technical
-* clean up backlog of d20framework and d20cs 
 * clean up release plan
+* clean up backlog of d20framework and d20cs 
+* clean up versions of d20framework and d20cs 
 * remove one deprecation warning per release (@SuppressWarnings("deprecation"))
 * update dependencies
 
