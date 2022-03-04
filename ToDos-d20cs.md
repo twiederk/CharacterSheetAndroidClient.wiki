@@ -10,13 +10,14 @@
 * [DONE] clean up versions of d20cs 
 * [DONE] clean up backlog of d20framework
 * [DONE] clean up backlog of d20cs 
-* remove one deprecation warning per release (@SuppressWarnings("deprecation"))
 * update dependencies
+* remove one deprecation warning per release (@SuppressWarnings("deprecation"))
 
 
 
 # ToDos
-* DoR
+* update dependencies
+
 * add feedback button to CharacterListActivity
   * check framework for feedback (firebase, google, rating api) 
     * search query: android feedback library 
