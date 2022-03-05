@@ -10,19 +10,17 @@
 * [DONE] clean up versions of d20cs 
 * [DONE] clean up backlog of d20framework
 * [DONE] clean up backlog of d20cs 
-* update dependencies
-* remove one deprecation warning per release (@SuppressWarnings("deprecation"))
+* [DONE] update dependencies
+* [DONE] remove one deprecation warning per release (@SuppressWarnings("deprecation"))
 
 
 
-# ToDos
-* update dependencies
-
+# To-Dos
+* customize feedback dialog
+* add Give Feedback button below character list
+* use differend icons in menu (@android:drawable/ic_menu_info_details)
 * add feedback button to CharacterListActivity
-  * check framework for feedback (firebase, google, rating api) 
-    * search query: android feedback library 
-    * http://maoni.rm3l.org/ (https://github.com/rm3l/maoni)
-    * https://github.com/pavelsust/Feedback
+  * http://maoni.rm3l.org/ (https://github.com/rm3l/maoni)
   * promo code for feedback
   * ask Saskia
   * contact Timothy (Styx) and ask about streaming 
