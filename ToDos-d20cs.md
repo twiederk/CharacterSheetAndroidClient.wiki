@@ -16,7 +16,6 @@
 
 
 # To-Dos
-* add Give Feedback button below character list
 * add firebase event when feedback dialog is called
 * use differend icons in menu (@android:drawable/ic_menu_info_details)
 
