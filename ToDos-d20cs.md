@@ -18,6 +18,7 @@
 # To-Dos
 * customize feedback dialog
 * add Give Feedback button below character list
+* add firebase event when feedback dialog is called
 * use differend icons in menu (@android:drawable/ic_menu_info_details)
 * add feedback button to CharacterListActivity
   * http://maoni.rm3l.org/ (https://github.com/rm3l/maoni)
