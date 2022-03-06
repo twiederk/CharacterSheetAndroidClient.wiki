@@ -29,9 +29,9 @@
 
 
 # Know-How
-[Open Source Guides](https://opensource.guide/)
-[Setting up file sharing](https://developer.android.com/training/secure-file-sharing/setup-sharing.html)
-[FileProvider](https://developer.android.com/reference/androidx/core/content/FileProvider)
+* [Open Source Guides](https://opensource.guide/)
+* [Setting up file sharing](https://developer.android.com/training/secure-file-sharing/setup-sharing.html)
+* [FileProvider](https://developer.android.com/reference/androidx/core/content/FileProvider)
 
 
 
