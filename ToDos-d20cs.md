@@ -17,6 +17,7 @@
 
 # To-Dos
 * add firebase event when feedback dialog is called
+** DoorbellFeedbackDialog().show(activity, characterListViewModel)
 * use differend icons in menu (@android:drawable/ic_menu_info_details)
 
 
