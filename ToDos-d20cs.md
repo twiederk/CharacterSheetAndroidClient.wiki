@@ -29,6 +29,7 @@
 
 
 # Know-How
+[Open Source Guides](https://opensource.guide/)
 
 
 
