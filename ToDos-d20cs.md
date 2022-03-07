@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* add feedback button to CharacterListActivity
+* [DONE] add feedback button to CharacterListActivity
 
 
 
@@ -16,9 +16,8 @@
 
 
 # To-Dos
-* add firebase event when feedback dialog is called
-** DoorbellFeedbackDialog().show(activity, characterListViewModel)
-* use differend icons in menu (@android:drawable/ic_menu_info_details)
+* DoD
+* Release
 
 
 
