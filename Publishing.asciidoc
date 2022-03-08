@@ -21,7 +21,8 @@
 
 
 = Statistics
-* add effort query (`C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb`) and update effort column in https://github.com/twiederk/CharacterSheetAndroidClient/wiki/Versions[versions]
+* add effort query (`C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb`)
+* update effort column in https://github.com/twiederk/CharacterSheetAndroidClient/wiki/Versions[versions]
 * update https://github.com/twiederk/CharacterSheetAndroidClient/wiki/Release-plan[release plan]
 
 
