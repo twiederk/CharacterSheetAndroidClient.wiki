@@ -16,7 +16,7 @@
 
 
 # To-Dos
-* DoD
+* send Know-How links to OnlineKnowHowList project
 * Release
 
 
