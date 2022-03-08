@@ -36,9 +36,9 @@
 * _//enworld.org_
 
 = Statistics
-* add effort query (`C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb`)
+* add effort query (`C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb`) and update effort column in https://github.com/twiederk/CharacterSheetAndroidClient/wiki/Versions[versions]
 * update https://github.com/twiederk/CharacterSheetAndroidClient/wiki/Release-plan[release plan]
-* add new version statistics (`C:\Daten\projects\DnDFramework\Vertrieb\Statistik.xlsx`)
+
 
 
 
