@@ -1,17 +1,9 @@
 # Requirements
 ## Business
-* [DONE] add feedback button to CharacterListActivity
 
 
 
 ## Technical
-* [DONE] clean up release plan
-* [DONE] clean up versions of d20framework
-* [DONE] clean up versions of d20cs 
-* [DONE] clean up backlog of d20framework
-* [DONE] clean up backlog of d20cs 
-* [DONE] update dependencies
-* [DONE] remove one deprecation warning per release (@SuppressWarnings("deprecation"))
 
 
 
