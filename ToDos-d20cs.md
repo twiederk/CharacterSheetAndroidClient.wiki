@@ -13,6 +13,8 @@
   * minor releases
   * major releases
   * Kotlin and Compose
+* remove max ranks from SkillPageFragment
+* remove skill points from SkillPageFragment
 * remove rank from display of skills
 * replace rank with selected in skills edit menu
 * use latest stable version of d20framework
