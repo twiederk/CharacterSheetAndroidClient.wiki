@@ -13,6 +13,7 @@
   * minor releases
   * major releases
   * Kotlin and Compose
+* create Abstract SkillPageFragment to avoid code duplication
 * remove rank from display of skills
 * replace rank with selected in skills edit menu
 * use latest stable version of d20framework
