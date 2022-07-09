@@ -13,9 +13,9 @@
   * minor releases
   * major releases
   * Kotlin and Compose
-* display skill tab for DnD5e
 * delete CommingSoonPageFragment
-* Tab trained should display skills with profession (rank= 1)
+* remove rank from display of skills
+* replace rank with selected in skills edit menu
 * use latest stable version of d20framework
 
 # Know-How
