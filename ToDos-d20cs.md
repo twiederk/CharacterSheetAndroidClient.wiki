@@ -14,6 +14,7 @@
   * major releases
   * Kotlin and Compose
 * replace rank with selected in skills edit menu
+* check display of skills with large device
 * use latest stable version of d20framework
 
 
