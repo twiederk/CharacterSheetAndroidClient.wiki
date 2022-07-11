@@ -15,6 +15,8 @@
   * Kotlin and Compose
 * replace rank with selected in skills edit menu
 * check display of skills with large device
+* fix com.d20charactersheet.framework.dac.dao.BaseSkillDaoTest.testGetCharacterSkills(BaseSkillDaoTest.kt:42)
+  * expected:<1[0]> but was:<1[1]>
 * use latest stable version of d20framework
 
 
