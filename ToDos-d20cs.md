@@ -17,6 +17,7 @@
 * check display of skills with large device
 * fix com.d20charactersheet.framework.dac.dao.BaseSkillDaoTest.testGetCharacterSkills(BaseSkillDaoTest.kt:42)
   * expected:<1[0]> but was:<1[1]>
+* rename skillProfession to skillProficiency
 * use latest stable version of d20framework
 
 
