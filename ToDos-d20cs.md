@@ -14,7 +14,6 @@
   * major releases
   * Kotlin and Compose
 * create update script for skills of DnD5e
-* use latest stable version of d20framework
 
 
 
