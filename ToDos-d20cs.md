@@ -11,6 +11,8 @@
 * update dependencies
   * Billing
   * Kotlin and Compose
+* DoD
+* Release
 
 
 
