@@ -9,9 +9,7 @@
 
 # To-Dos
 * update dependencies
-  * patch releases
-  * minor releases
-  * major releases
+  * Billing
   * Kotlin and Compose
 
 
