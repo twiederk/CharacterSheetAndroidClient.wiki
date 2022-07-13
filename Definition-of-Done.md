@@ -1,5 +1,5 @@
 * inspect code (scope: No SQL)
-* number of @SuppressWarnings: 32
+* number of @SuppressWarnings: 46
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
