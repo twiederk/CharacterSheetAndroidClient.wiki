@@ -3,7 +3,7 @@
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-  * unit tests: 201 / 201
+  * unit tests: 204 / 204
   * coverage: Class: 19% | Method: 9% | Line: 7% (com.android.ash.charactersheet)
   * instrumented tests: 270 / 270
 * squashed to one commit
