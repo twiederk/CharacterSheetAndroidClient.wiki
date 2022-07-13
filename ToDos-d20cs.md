@@ -4,13 +4,10 @@
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 
 
 # To-Dos
-* update dependencies
-  * Billing
-  * Kotlin and Compose
 * DoD
 * Release
 
@@ -21,4 +18,4 @@
 
 
 # Ideas
-
+* update billing library
