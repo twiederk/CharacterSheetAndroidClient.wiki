@@ -6,11 +6,7 @@
 * use [Maoni](http://maoni.rm3l.org/) feedback dialog
 
 
-## DnD5e
-### SkillPageFragment
-* read rules and implement
-
-
 ## Technical
 * update dependencies
+  * update billing library
 * remove one deprecation warning per release (@SuppressWarnings("deprecation"))  
