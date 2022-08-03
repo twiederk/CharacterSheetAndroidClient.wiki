@@ -5,14 +5,12 @@
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 
 
 
 # To-Dos
-* DoR
-* update dependencies
-  * Compose 1.2.0
+
 
 
 
