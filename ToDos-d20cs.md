@@ -1,13 +1,18 @@
 # Requirements
 ## Business
+* Scoped Storage with Android 11
 
 
 
 ## Technical
+* update dependencies
 
 
 
 # To-Dos
+* DoR
+* update dependencies
+  * Compose 1.2.0
 
 
 
