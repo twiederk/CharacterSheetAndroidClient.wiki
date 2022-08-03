@@ -10,7 +10,7 @@
 
 
 # To-Dos
-
+https://github.com/twiederk/AdventureBookResolverNativeApp/blob/master/app/src/main/java/com/d20charactersheet/adventurebookresolver/nativeapp/gui/MainActivity.kt
 
 
 
