@@ -10,7 +10,7 @@
 
 
 # To-Dos
-
+* send Know-How links to OnlineKnowHowList project
 
 
 # Know-How
