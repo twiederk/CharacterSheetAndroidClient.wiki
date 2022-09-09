@@ -7,6 +7,11 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 * add feedback button to sheet
 * use [Maoni](http://maoni.rm3l.org/) feedback dialog
 
+## Sheet
+* add Battle tab
+  * hitpoints
+  * init
+  * attacks
 
 ## Technical
 * update dependencies
