@@ -13,8 +13,7 @@
 
 
 # To-Dos
-* Fix unit test
-  * Caused by: java.lang.IllegalArgumentException: Unsupported class file major version 61
+
 
 
 # Know-How
