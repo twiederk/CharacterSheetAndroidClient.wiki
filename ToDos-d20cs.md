@@ -7,8 +7,8 @@
 * [DONE] Update Android Studio
 * Update Gradle
 * Update dependencies
-* Update targetSdkVersion
-* Update minSdkVersion
+* [DONE] Update targetSdkVersion
+* [DONE] Update minSdkVersion
 
 
 
