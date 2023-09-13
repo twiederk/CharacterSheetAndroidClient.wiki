@@ -5,7 +5,7 @@
 
 ## Technical
 * [DONE] Update Android Studio
-* Update Gradle
+* [DONE] Update Gradle
 * Update dependencies
 * [DONE] Update targetSdkVersion
 * [DONE] Update minSdkVersion
