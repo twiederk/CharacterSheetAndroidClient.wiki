@@ -14,9 +14,10 @@
 
 # To-Dos
 * Update dependencies
+  * update Kotlin and Compose version
   * update androidTestImplementation block
   * update implementation block
-
+* fix file access rights (see ImportActivity)
 
 # Know-How
 
