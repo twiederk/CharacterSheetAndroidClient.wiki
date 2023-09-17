@@ -13,9 +13,9 @@
 
 
 # To-Dos
-* fix all occurences of READ_EXTERNAL_STORAGE
-  * Manifest.permission.READ_MEDIA_IMAGES
-  * if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+* DoD
+* Release
+
 
 
 # Know-How
