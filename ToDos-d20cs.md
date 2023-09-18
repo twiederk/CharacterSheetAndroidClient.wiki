@@ -1,6 +1,7 @@
 # Requirements
 ## Business
-* Update URL to homepage
+* [DONE] Update URL to homepage
+* [DONE] Update copyright
 
 
 ## Technical
