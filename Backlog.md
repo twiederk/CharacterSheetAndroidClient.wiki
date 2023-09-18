@@ -17,3 +17,5 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 * update dependencies
   * update billing library
 * remove one deprecation warning per release (@SuppressWarnings("deprecation"))  
+* fix errors of inspect code (scope: No SQL)
+* remove warnings of inspect code (scope: No SQL)
