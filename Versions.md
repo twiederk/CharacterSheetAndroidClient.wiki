@@ -2,6 +2,7 @@
 
 | Version | Date | Effort | Features |
 |--:|---|--:|---|
+|4.14.0|18.09.2023|7|* Updated Android Grade Plugin, Kotlin, targetSdk (Android 14), minSdk (Android 9) and dependencies.<br>* Updated URL to homepage and updated your of copyright.|
 |4.13.0|06.08.2022|6|* Added support for scoped storage.<br>* Updated to Compose 1.2.0.|
 |4.12.0|15.07.2022|12|* Added skills for Dungeon & Dragons 5th edition.|
 |4.11.0|08.03.2022|7|* Added option to sent feedback about the app directly to the developer.<br>* Cleaned up release plan, versions and backup.<br>* Added versions and backup to wiki.|
