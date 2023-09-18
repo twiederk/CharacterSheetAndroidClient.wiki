@@ -16,7 +16,7 @@ Du musst die Erklärung zur Werbe-ID ausfüllen, bevor du ein App für Android 1
 
 
 # Know-How
-
+* https://support.google.com/googleplay/android-developer/answer/6048248?hl=de
 
 
 # Ideas
