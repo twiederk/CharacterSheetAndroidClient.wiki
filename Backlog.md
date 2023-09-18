@@ -5,7 +5,6 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 ## Fast Feedback
 * add Google rating API
 * add feedback button to sheet
-* use [Maoni](http://maoni.rm3l.org/) feedback dialog
 
 ## Sheet
 * add Battle tab
@@ -14,8 +13,5 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
   * attacks
 
 ## Technical
-* update dependencies
-  * update billing library
 * remove one deprecation warning per release (@SuppressWarnings("deprecation"))  
-* fix errors of inspect code (scope: No SQL)
 * remove warnings of inspect code (scope: No SQL)
