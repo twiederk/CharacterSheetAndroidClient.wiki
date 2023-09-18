@@ -10,7 +10,8 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # To-Dos
-* DoR
+* Deine App ist auf Android 13 (API 33) oder höher ausgerichtet. Du musst die Verwendung von Werbe-IDs in der Play Console deklarieren.
+Du musst die Erklärung zur Werbe-ID ausfüllen, bevor du ein App für Android 13 (API 33) veröffentlichen kannst. Wir verwenden diese Erklärung, um Sicherheitsmaßnahmen in der Play Console zu implementieren. Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-ID verwendet wird, müssen im Manifest die Berechtigung "com.google.android.gms.permission.AD_ID" enthalten
 
 
 
