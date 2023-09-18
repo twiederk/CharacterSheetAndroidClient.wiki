@@ -10,7 +10,7 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # To-Dos
-* Release
+* DoR
 
 
 
