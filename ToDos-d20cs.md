@@ -14,7 +14,10 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # Know-How
-* https://support.google.com/googleplay/android-developer/answer/6048248?hl=de
+* [Werbe-ID](https://support.google.com/googleplay/android-developer/answer/6048248?hl=de)
+* [Migrate to Google Play Billing Library 6 from versions 4 or 5](https://developer.android.com/google/play/billing/migrate-gpblv6)
+* [Integrate the Google Play Billing Library into your app](https://developer.android.com/google/play/billing/integrate#kotlin)
+* [Google Play Billing Samples](https://github.com/android/play-billing-samples)
 
 
 # Ideas
