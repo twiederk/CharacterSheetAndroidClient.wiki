@@ -10,7 +10,11 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # To-Dos
-
+* continue with [Launch the purchase flow](https://developer.android.com/google/play/billing/integrate#launch)
+* compare Billing with Billing6 line by line
+* convert/copy Billing tests to Billing6 tests
+* remove old Billing class completely from project
+* read about how to test billing/purchase
 
 
 # Know-How
