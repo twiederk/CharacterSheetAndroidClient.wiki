@@ -10,12 +10,10 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # To-Dos
-* update dependencies
-  * try to update mockito-kotlin
 * remove old Billing class completely from project
 * remove sku completely form project
-* read about how to test billing/purchase
-
+* DoD
+* Release
 
 
 # Know-How
