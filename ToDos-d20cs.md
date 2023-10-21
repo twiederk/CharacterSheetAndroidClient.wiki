@@ -14,6 +14,7 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 * compare Billing with Billing6 line by line
 * convert/copy Billing tests to Billing6 tests
 * remove old Billing class completely from project
+* remove sku completely form project
 * read about how to test billing/purchase
 
 
