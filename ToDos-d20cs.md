@@ -10,7 +10,7 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # To-Dos
-* Upload Know-How page to homepage at http://d20cs.bplaced.net/
+* Upload know-how.html and history.html to homepage at http://d20cs.bplaced.net/
 * Release
 
 
