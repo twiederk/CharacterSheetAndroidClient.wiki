@@ -3,7 +3,7 @@
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-  * unit tests: 204 / 204
+  * unit tests: 202 / 202
   * instrumented tests: 270 / 270
 * squashed to one commit
 * merged into master branch!!!
