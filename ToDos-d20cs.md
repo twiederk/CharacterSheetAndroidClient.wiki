@@ -6,7 +6,7 @@
 * [DONE] Du musst die Erklärung zur Werbe-ID ausfüllen, bevor du ein App für Android 13 (API 33) veröffentlichen kannst. Wir verwenden diese Erklärung, um Sicherheitsmaßnahmen in der Play Console zu implementieren.
 Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-ID verwendet wird, müssen im Manifest die Berechtigung "com.google.android.gms.permission.AD_ID" enthalten
 * [DONE] Diese App ist auf Android 14 oder höher ausgerichtet und deine aktuelle Version der Play Billing Library unterstützt Android 14 nicht. Um die neueste Android-Version verwenden zu können, aktualisiere deine PBL-Version auf 5.2.1 oder 6.0.1 und höher.
-* fix errors of inspect code (scope: No SQL)
+* [DONE] fix errors of inspect code (scope: No SQL)
 
 
 # To-Dos
@@ -23,3 +23,4 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # Ideas
+* fix warnings of inspect code (scope: No SQL)
