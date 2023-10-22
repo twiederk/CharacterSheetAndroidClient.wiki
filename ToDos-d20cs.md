@@ -23,4 +23,3 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # Ideas
-* fix warnings of inspect code (scope: No SQL)
