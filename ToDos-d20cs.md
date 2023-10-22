@@ -10,7 +10,6 @@ Apps, die auf Android 13 oder höher ausgerichtet sind und bei denen die Werbe-I
 
 
 # To-Dos
-* remove old Billing class completely from project
 * remove sku completely form project
 * DoD
 * Release
