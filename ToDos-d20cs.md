@@ -6,7 +6,8 @@
 
 
 # To-Dos
-
+* DoD
+* Release
 
 # Know-How
 
