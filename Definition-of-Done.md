@@ -1,4 +1,4 @@
-* inspect code (scope: No SQL)
+* inspect code (scope: No SQL): 196 warnings, 14 weak warnings
 * number of @SuppressWarnings: 46
 * check release notes in strings.xml
 * all code changes committed
