@@ -15,3 +15,4 @@
 * remove one deprecation warning per release (@SuppressWarnings("deprecation"))  
 * remove warnings of inspect code (scope: No SQL)
 * exclude sql files in inspection scope: No SQL
+* Update bundletool to current version (install.bat, createBundle.bat)
