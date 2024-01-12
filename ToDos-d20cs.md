@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* Library aktualisieren, wollte ich eh machen, behebt aber wahrscheinlich nicht das Problem
 * Library entfernen, habe die Ergebnisse kaum gebraucht, aber waren schon interessant
 * Form anpassen, behebt das Problem vielleicht nicht
 * Link zu Private Policy aktualisieren, behebt das Problem nicht
