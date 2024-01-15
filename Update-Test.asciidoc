@@ -3,15 +3,15 @@
 `uninstall`
 
 = Install last version
-`install 4.15.0`
+`install 4.15.1`
 
 * start d20cs on device to run SQL Scripts to create database
 * check version
 
 = Update to new version
-`createBundle 4.15.1`
+`createBundle 4.15.2`
 
-`install 4.15.1`
+`install 4.15.2`
 
 = Test
 * start new version
