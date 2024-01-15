@@ -2,6 +2,7 @@
 
 | Version | Date | Effort | Features |
 |--:|---|--:|---|
+|4.15.2|15.01.2024|2|* Updated dependencies|
 |4.15.1|25.10.2023|2|* Bug fix: Fixed crash on devices with xxxhdpi and ldpi|
 |4.15.0|22.10.2023|7|* Updated to Google Play Billing Library version 6<br>* Updated jvmTarget from 1.8 to 11<br>* Updated dependencies<br>* Added permission for advertisement id|
 |4.14.0|18.09.2023|7|* Updated Android Grade Plugin, Kotlin, targetSdk (Android 14), minSdk (Android 9) and dependencies.<br>* Updated URL to homepage and updated your of copyright.|
